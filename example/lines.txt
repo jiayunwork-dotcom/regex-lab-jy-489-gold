@@ -1,0 +1,10 @@
+alice@example.com
+bob.smith@mail.example.org
+not-an-email
+2026-08-17 10:23:01 info startup complete
+2026-08-17 10:23:45 warn disk usage 91%
+2026-08-17 10:24:02 error failed to connect to db
+2026-08-17 10:25:10 info retrying connection
+carol@10.0.0.8
+127.0.0.1 - - "GET /index.html" 200
+dave+newsletter@sub.example.net
